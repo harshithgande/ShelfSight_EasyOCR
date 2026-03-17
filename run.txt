@@ -1,0 +1,15 @@
+# How to Run
+
+## Install
+pip install flask easyocr openai opencv-python numpy
+
+## Set API key
+export OPENAI_API_KEY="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"
+
+## Start server
+python app.py
+
+## Test
+curl -X POST http://localhost:5000/phase1 \
+  -F 'image=@test_aisle.jpg' \
+  -F 'item=Coke'
